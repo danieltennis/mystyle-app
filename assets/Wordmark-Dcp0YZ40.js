@@ -1,0 +1,1 @@
+import{v as e}from"./index-CSFtXHqZ.js";var t=e();function n({className:e=``,tone:n=`dark`}){return(0,t.jsxs)(`span`,{className:`font-display leading-none ${n===`light`?`text-[#f9f6ef]`:`text-night`} ${e}`,style:{letterSpacing:`-0.085em`},children:[`My`,(0,t.jsx)(`span`,{className:`italic ${n===`light`?`text-champagne`:`text-[#9b7b4e]`}`,children:`Style`})]})}export{n as t};
