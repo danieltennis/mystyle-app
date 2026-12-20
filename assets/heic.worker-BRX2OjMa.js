@@ -1,0 +1,3 @@
+(function(){self.onmessage=async({data:{file:e,url:t}})=>{try{let{default:n}=await import(
+/* @vite-ignore */
+t),[r]=new(await(n())).HeifDecoder().decode(new Uint8Array(await e.arrayBuffer())),i=r.get_width(),a=r.get_height();if(!(i>0&&a>0&&i*a<=165e5))throw Error(`Image size`);let o=new ImageData(i,a);r.display(o,e=>{self.postMessage(e,{transfer:e?[e.data.buffer]:[]})})}catch{self.postMessage(null)}}})();
