@@ -1,1 +1,0 @@
-import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{t}from"./jsx-runtime-DsDUoChv.js";import{r as n}from"./catalog-C6br0OiG.js";var r=e(t(),1),i=(e,t,i)=>r.jsx(e,n(e,t),i),a=(e,t,i)=>r.jsxs(e,n(e,t),i);export{i as n,a as r,r as t};
