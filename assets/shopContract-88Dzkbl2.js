@@ -1,0 +1,1 @@
+var e={q:100,limit:50,page:5};export{e as t};
