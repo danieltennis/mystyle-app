@@ -1,0 +1,1 @@
+import{_i as e,do as t,lr as n,na as r}from"./app-KXwFLmG3.js";var i=(e,t)=>`${r(e)} · ${r(t)}`;function a(e,r){let a=r.find(n=>t(n).id===e);if(a)return t(a);let o=n(e);return o&&{...o.garment,name:i(o.kind,o.colour)}}var o=t=>e(t??[]);export{i as n,o as r,a as t};
