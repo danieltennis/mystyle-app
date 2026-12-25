@@ -1,0 +1,1 @@
+import{Ll as e,cl as t,cr as n,vc as r}from"./app-Dcx1_J2U.js";var i=(e,t)=>`${n(e)} · ${n(t)}`;function a(n,r){let a=r.find(t=>e(t).id===n);if(a)return e(a);let o=t(n);return o&&{...o.garment,name:i(o.kind,o.colour)}}var o=e=>r(e??[]);export{i as n,o as r,a as t};

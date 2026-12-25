@@ -1,0 +1,1 @@
+import{gm as e,kf as t}from"./app-Dcx1_J2U.js";var n=()=>Promise.allSettled([e(),t()]);function r(){setTimeout(()=>void n(),5e3),window.addEventListener(`online`,()=>void n())}export{r as keepCatchingUp};
