@@ -1,0 +1,1 @@
+import{Or as e,Ud as t,bu as n,ld as r}from"./app-C1UvNsew.js";var i=(t,n)=>`${e(t)} · ${e(n)}`;function a(e,n){let a=n.find(n=>t(n).id===e);if(a)return t(a);let o=r(e);return o&&{...o.garment,name:i(o.kind,o.colour)}}var o=e=>n(e??[]);export{i as n,o as r,a as t};
