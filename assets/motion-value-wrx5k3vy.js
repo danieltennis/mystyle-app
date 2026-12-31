@@ -1,1 +1,0 @@
-import{O as e}from"./early-press-D6KJA5Wn.js";var t=(t,n,r,i={},a,o)=>s=>{let c={},l=e(c,t,n,r,i,a,!1,o)(s);return c.animation?.start(),l};export{t};
