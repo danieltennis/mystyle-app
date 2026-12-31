@@ -1,1 +1,0 @@
-import{Rd as e,hu as t,id as n,wr as r}from"./app-CKklsz06.js";var i=(e,t)=>`${r(e)} · ${r(t)}`;function a(t,r){let a=r.find(n=>e(n).id===t);if(a)return e(a);let o=n(t);return o&&{...o.garment,name:i(o.kind,o.colour)}}var o=e=>t(e??[]);export{i as n,o as r,a as t};
