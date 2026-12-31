@@ -1,1 +1,0 @@
-import{Cl as e,Hu as t,nr as n,pu as r}from"./app-DWWu5P_s.js";var i=(e,t)=>`${n(e)} · ${n(t)}`;function a(e,n){let a=n.find(n=>t(n).id===e);if(a)return t(a);let o=r(e);return o&&{...o.garment,name:i(o.kind,o.colour)}}var o=t=>e(t??[]);export{i as n,o as r,a as t};
