@@ -1,0 +1,1 @@
+import{Yh as e,kv as t}from"./app-CfZNHMGi.js";var n=()=>Promise.allSettled([t(),e()]);function r(){setTimeout(()=>void n(),5e3),window.addEventListener(`online`,()=>void n())}export{r as keepCatchingUp};

@@ -1,1 +1,0 @@
-import{oh as e,u_ as t}from"./app-C1UvNsew.js";var n=()=>Promise.allSettled([t(),e()]);function r(){setTimeout(()=>void n(),5e3),window.addEventListener(`online`,()=>void n())}export{r as keepCatchingUp};
