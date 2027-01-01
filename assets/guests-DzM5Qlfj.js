@@ -1,1 +1,0 @@
-import{Nu as e,Sd as t,Vr as n,nf as r}from"./app-CkWCiPuj.js";var i=(e,t)=>`${n(e)} · ${n(t)}`;function a(e,n){let a=n.find(t=>r(t).id===e);if(a)return r(a);let o=t(e);return o&&{...o.garment,name:i(o.kind,o.colour)}}var o=t=>e(t??[]);export{i as n,o as r,a as t};
