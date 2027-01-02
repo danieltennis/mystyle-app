@@ -1,1 +1,0 @@
-import{Qu as e,br as t,gu as n,xf as r}from"./app-DlA7sDjn.js";var i=(e,n)=>`${t(e)} · ${t(n)}`;function a(t,n){let a=n.find(e=>r(e).id===t);if(a)return r(a);let o=e(t);return o&&{...o.garment,name:i(o.kind,o.colour)}}var o=e=>n(e??[]);export{i as n,o as r,a as t};

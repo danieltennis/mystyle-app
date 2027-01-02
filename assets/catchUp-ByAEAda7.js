@@ -1,0 +1,1 @@
+import{Rv as e,sy as t}from"./app-CAxXc69c.js";var n=()=>Promise.allSettled([t(),e()]);function r(){setTimeout(()=>void n(),5e3),window.addEventListener(`online`,()=>void n())}export{r as keepCatchingUp};

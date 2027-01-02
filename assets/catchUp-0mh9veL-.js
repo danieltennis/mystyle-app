@@ -1,1 +1,0 @@
-import{eg as e,iv as t}from"./app-DlA7sDjn.js";var n=()=>Promise.allSettled([t(),e()]);function r(){setTimeout(()=>void n(),5e3),window.addEventListener(`online`,()=>void n())}export{r as keepCatchingUp};
