@@ -1,0 +1,1 @@
+import{Wv as e,py as t}from"./app-CHsFq3I4.js";var n=()=>Promise.allSettled([t(),e()]);function r(){setTimeout(()=>void n(),5e3),window.addEventListener(`online`,()=>void n())}export{r as keepCatchingUp};
