@@ -1,1 +1,0 @@
-import{Hh as e,K_ as t}from"./app-H7N9Jlxx.js";var n=()=>Promise.allSettled([t(),e()]);function r(){setTimeout(()=>void n(),5e3),window.addEventListener(`online`,()=>void n())}export{r as keepCatchingUp};
